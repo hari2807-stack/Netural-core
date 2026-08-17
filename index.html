@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>NEURAL // HOLOGRAPHIC CORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="app">
+
+  <canvas id="scene"></canvas>
+
+  <!-- TOP LEFT -->
+  <section class="hud system">
+
+    <div class="brand">NEURAL<span>//</span>CORE</div>
+    <div class="subtitle">HOLOGRAPHIC GESTURE ENGINE</div>
+
+    <div class="data">
+      <div><span>SYSTEM</span><b id="systemStatus">BOOTING</b></div>
+      <div><span>GESTURE</span><b id="gestureName">NONE</b></div>
+      <div><span>HANDS</span><b id="handCount">0</b></div>
+      <div><span>CONFIDENCE</span><b id="confidence">0%</b></div>
+      <div><span>MODE</span><b>REALTIME</b></div>
+    </div>
+
+    <button id="cameraBtn">ACTIVATE CAMERA</button>
+
+  </section>
+
+
+  <!-- TOP RIGHT -->
+  <section class="hud matrix">
+
+    <div class="panel-title">HOLOGRAM MATRIX</div>
+
+    <div class="shape-grid">
+
+      <button data-shape="heart">HEART</button>
+      <button data-shape="galaxy">GALAXY</button>
+      <button data-shape="dna">DNA</button>
+
+      <button data-shape="sphere">SPHERE</button>
+      <button data-shape="torus">TORUS</button>
+      <button data-shape="cube">CUBE</button>
+
+      <button data-shape="wave">WAVE</button>
+      <button data-shape="flower">FLOWER</button>
+      <button data-shape="star">STAR</button>
+
+      <button data-shape="helix">HELIX</button>
+      <button data-shape="atom">ATOM</button>
+      <button data-shape="pyramid">PYRAMID</button>
+
+    </div>
+
+  </section>
+
+
+  <!-- BOTTOM LEFT -->
+  <section class="hud telemetry">
+
+    <div class="panel-title">HAND TELEMETRY</div>
+
+    <div class="meter">
+      <span>OPEN</span>
+      <i><b id="openMeter"></b></i>
+      <em id="openValue">0%</em>
+    </div>
+
+    <div class="meter">
+      <span>PINCH</span>
+      <i><b id="pinchMeter"></b></i>
+      <em id="pinchValue">0%</em>
+    </div>
+
+    <div class="meter">
+      <span>FIST</span>
+      <i><b id="fistMeter"></b></i>
+      <em id="fistValue">0%</em>
+    </div>
+
+    <div class="meter">
+      <span>POINT</span>
+      <i><b id="pointMeter"></b></i>
+      <em id="pointValue">0%</em>
+    </div>
+
+    <div class="meter">
+      <span>OK</span>
+      <i><b id="okMeter"></b></i>
+      <em id="okValue">0%</em>
+    </div>
+
+  </section>
+
+
+  <!-- BOTTOM RIGHT -->
+  <section class="hud commands">
+
+    <div class="panel-title">GESTURE COMMANDS</div>
+
+    <div class="command-grid">
+      <span>OPEN PALM</span><b>EXPAND</b>
+      <span>FIST</span><b>COMPRESS</b>
+      <span>PINCH</span><b>PRECISION</b>
+      <span>POINT</span><b>NEXT</b>
+      <span>PEACE</span><b>HEART</b>
+      <span>THUMBS UP</span><b>GALAXY</b>
+      <span>OK</span><b>SPHERE</b>
+      <span>ROCK</span><b>TORUS</b>
+      <span>CALL</span><b>DNA</b>
+      <span>3 FINGERS</span><b>FLOWER</b>
+      <span>4 FINGERS</span><b>STAR</b>
+      <span>2 HANDS</span><b>SCALE / ROTATE</b>
+    </div>
+
+  </section>
+
+
+  <!-- CAMERA -->
+  <section class="camera-panel">
+
+    <div class="camera-title">LIVE HAND TRACKING</div>
+
+    <div class="camera-view">
+      <video id="camera" autoplay playsinline muted></video>
+      <canvas id="handCanvas"></canvas>
+    </div>
+
+  </section>
+
+
+  <!-- CENTER -->
+  <div id="centerHUD">
+    <div class="crosshair"></div>
+    <div id="message">NEURAL CORE READY</div>
+  </div>
+
+
+  <!-- PROJECTOR BASE -->
+  <div class="projector-ui">
+
+    <div class="projector-ring r1"></div>
+    <div class="projector-ring r2"></div>
+    <div class="projector-ring r3"></div>
+
+    <div class="projector-core"></div>
+
+    <div class="projector-label">
+      HOLOGRAPHIC EMITTER
+    </div>
+
+  </div>
+
+
+  <div class="scanline"></div>
+
+</div>
+
+
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
