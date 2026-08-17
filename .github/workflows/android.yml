@@ -43,12 +43,20 @@ jobs:
           {
             "appId": "com.neuralcore.app",
             "appName": "Neural Core",
-            "webDir": "www"
+            "webDir": "www",
+            "server": {
+              "androidScheme": "https"
+            }
           }
           EOF
 
       - name: Add Android
         run: npx cap add android
+
+      - name: Add camera permission
+        run: |
+          sed -i '/<manifest /a\
+          <uses-permission android:name="android.permission.CAMERA" />' android/app/src/main/AndroidManifest.xml
 
       - name: Sync Capacitor
         run: npx cap sync android
